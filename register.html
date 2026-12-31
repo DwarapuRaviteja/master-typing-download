@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="theme-color" content="#0c111a"><title>Windows download — MASTER TYPING</title><link rel="icon" href="./assets/logo.png"><link rel="stylesheet" href="./styles.css"><script type="module" src="./register.js"></script></head>
+<body class="registration-body"><a class="skip" href="#main">Skip to registration</a>
+<header class="header"><div class="container nav"><a class="brand" href="./index.html"><img src="./assets/logo.png" alt=""><span>MASTER <b>TYPING</b><small>LEARN. PRACTICE. ANALYZE. MASTER.</small></span></a><a class="back-link" href="./index.html#download">← Back to website</a></div></header>
+<main id="main" class="container registration-layout">
+<section class="registration-intro"><span class="eyebrow">WINDOWS DESKTOP EDITION</span><h1>Ready to<br><em>master typing?</em></h1><p>Complete a one-time email verification to download the free Windows installer.</p>
+<div class="installer-summary"><img src="./assets/logo.png" alt=""><div><strong>MASTER TYPING</strong><span>v0.9.0 · Windows 10/11 · 64-bit</span><small>153 MB · Pre-release</small></div></div>
+<ul class="checks"><li>Free and open source</li><li>Offline desktop application</li><li>Private registration; local typing progress</li></ul>
+<p class="registration-note">No password or application account required. Your email is used to verify this download registration.</p>
+</section>
+<section class="registration-card" aria-label="Download registration">
+<ol class="steps" aria-label="Registration progress"><li class="current" id="step-details"><span>1</span> Details</li><li id="step-verify"><span>2</span> Verify</li><li id="step-download"><span>3</span> Download</li></ol>
+<div id="details-panel">
+<h2 tabindex="-1" id="details-heading">Tell us a little about you.</h2><p>Enter your details to receive a verification code by email.</p>
+<form id="details-form">
+<label for="full-name">Full name</label><input id="full-name" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name" placeholder="Your full name">
+<label for="gender">Gender</label><select id="gender" name="gender" required><option value="" selected disabled>Select an option</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Other</option><option>Prefer not to say</option></select>
+<label for="email">Email address</label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+<label class="consent"><input id="consent" type="checkbox" required><span>I agree that my name, gender preference, verified email and registration time will be stored privately for download registration. <a href="./privacy.html" target="_blank" rel="noopener">Privacy notice</a></span></label>
+<button class="button primary full" id="send-button" type="submit" disabled>Send verification code <span aria-hidden="true">→</span></button>
+</form>
+</div>
+<div id="verify-panel" hidden>
+<div class="state-icon">✉</div><h2 id="verify-heading" tabindex="-1">Check your inbox.</h2><p>Enter the code sent to <strong id="sent-to"></strong>. Check your spam folder if needed.</p>
+<form id="verify-form"><label for="otp">Email verification code</label><input id="otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" minlength="6" maxlength="10" pattern="[0-9]{6,10}" required placeholder="Enter code" class="otp-input"><button class="button primary full" id="verify-button" type="submit">Verify & download <span aria-hidden="true">↓</span></button></form>
+<div class="verify-actions"><button type="button" id="resend-button" class="text-button">Resend code</button><button type="button" id="edit-button" class="text-button">Change details</button></div>
+</div>
+<div id="save-panel" hidden><div class="state-icon">✓</div><h2 id="save-heading" tabindex="-1">Email verified.</h2><p>Your verified registration is being saved. Your installer will start downloading when that completes.</p><button class="button primary full" id="retry-button" type="button">Retry registration & download</button><button class="text-button" id="restart-button" type="button">Start again</button></div>
+<div id="success-panel" hidden><div class="state-icon success-icon">✓</div><h2 id="success-heading" tabindex="-1">You're ready to type.</h2><p>Your email has been verified and your registration saved. Your Windows download has been requested automatically.</p><div class="install-note"><strong>Next steps</strong><p>Open the downloaded EXE and follow the setup wizard. The installer is unsigned: check the GitHub source before running it.</p></div><a id="manual-download" class="button primary full" rel="noopener noreferrer">Click here to download again <span aria-hidden="true">↓</span></a><a class="back-link" href="./index.html">← Return to the website</a></div>
+<p id="status" class="status" role="status" aria-live="polite">Checking download service…</p>
+<div class="registration-foot"><span>◉</span> Registration data is not publicly readable.</div>
+</section></main>
+<footer class="footer"><div class="container footer-bottom"><span>MASTER TYPING · Free and open source</span><a class="creator" href="https://dwarapuraviteja.github.io/My_Portfolio/" target="_blank" rel="noopener noreferrer">Rishi's Creations <span aria-hidden="true">↗</span></a></div></footer>
+<noscript><div class="noscript">JavaScript is required for secure email verification.</div></noscript>
+</body></html>
